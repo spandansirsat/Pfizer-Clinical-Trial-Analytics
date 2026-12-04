@@ -1,0 +1,22 @@
+# Raw clinical trial data
+data/raw/*
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Private credentials
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
