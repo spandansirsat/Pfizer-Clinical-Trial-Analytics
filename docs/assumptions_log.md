@@ -60,3 +60,67 @@ Pending approval: Extraction method and handling of important fields with high m
 
 Current status: Permanent data cleaning is paused until mentor clarification.
 
+
+
+
+
+\## Mentor Clarifications - 9 December 2026
+
+
+
+Dataset: Continue with the existing 10,218 records and CSV format.
+
+
+
+
+
+
+
+Missing values: Drop unnecessary columns exceeding 40% null values. Retain essential non-imputable information with separate missing-value flags.
+
+
+
+
+
+
+
+Median imputation: Use for suitable numeric fields and create imputation flags.
+
+
+
+
+
+
+
+Enrollment duration: Use primary completion date minus start date and explicitly label it as a proxy.
+
+
+
+
+
+
+
+Participant dropout: Set missing counts to a NULL dropout rate. Exclude invalid counts and flag inconsistent participant flow.
+
+
+
+
+
+
+
+Date handling: Create separate date-quality flags.
+
+
+
+
+
+
+
+Termination rate: Divide terminated, suspended and withdrawn trials by all closed trials, including completed trials.
+
+
+
+
+
+
+
