@@ -20,3 +20,18 @@ secrets.json
 ~$*
 Thumbs.db
 .DS_Store
+
+# Additional raw data files
+/clinical_trials_raw.csv
+/clinical_trials_raw.json
+
+# Backup files
+*.bak
+
+# Duplicate screenshot in project root
+/w1_ta_coverage.png
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3

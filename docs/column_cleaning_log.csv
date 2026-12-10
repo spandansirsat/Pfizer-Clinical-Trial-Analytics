@@ -1,0 +1,83 @@
+column_name,missing_percentage,action,reason
+protocolSection.oversightModule.fdaaa801Violation,99.99,Drop,More than 40% missing values
+annotationSection.annotationModule.violationAnnotation.violationEvents,99.99,Drop,More than 40% missing values
+resultsSection.baselineCharacteristicsModule.typeUnitsAnalyzed,99.9,Drop,More than 40% missing values
+documentSection.largeDocumentModule.noSap,99.88,Drop,More than 40% missing values
+resultsSection.participantFlowModule.typeUnitsAnalyzed,99.84,Retain,Protected for analytical requirements
+protocolSection.identificationModule.orgStudyIdInfo.type,99.75,Drop,More than 40% missing values
+protocolSection.identificationModule.orgStudyIdInfo.link,99.75,Drop,More than 40% missing values
+protocolSection.oversightModule.isUnapprovedDevice,99.68,Drop,More than 40% missing values
+protocolSection.identificationModule.nctIdAliases,99.58,Drop,More than 40% missing values
+protocolSection.referencesModule.availIpds,99.51,Drop,More than 40% missing values
+protocolSection.statusModule.expandedAccessInfo.nctId,99.31,Drop,More than 40% missing values
+protocolSection.statusModule.expandedAccessInfo.statusForNctId,99.31,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.responsibleParty.oldNameTitle,99.27,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.responsibleParty.oldOrganization,99.27,Drop,More than 40% missing values
+protocolSection.eligibilityModule.genderDescription,98.66,Drop,More than 40% missing values
+resultsSection.moreInfoModule.pointOfContact.phoneExt,98.66,Drop,More than 40% missing values
+annotationSection.annotationModule.unpostedAnnotation.unpostedResponsibleParty,98.52,Drop,More than 40% missing values
+annotationSection.annotationModule.unpostedAnnotation.unpostedEvents,98.52,Drop,More than 40% missing values
+protocolSection.eligibilityModule.genderBased,97.71,Drop,More than 40% missing values
+derivedSection.miscInfoModule.submissionTracking.submissionInfos,97.38,Drop,More than 40% missing values
+derivedSection.miscInfoModule.submissionTracking.estimatedResultsFirstSubmitDate,97.38,Drop,More than 40% missing values
+protocolSection.statusModule.dispFirstSubmitQcDate,95.14,Drop,More than 40% missing values
+resultsSection.moreInfoModule.limitationsAndCaveats.description,94.96,Drop,More than 40% missing values
+derivedSection.miscInfoModule.removedCountries,93.74,Drop,More than 40% missing values
+protocolSection.statusModule.dispFirstPostDateStruct.type,93.62,Drop,More than 40% missing values
+protocolSection.statusModule.dispFirstPostDateStruct.date,93.62,Drop,More than 40% missing values
+protocolSection.statusModule.dispFirstSubmitDate,93.56,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.url,93.09,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.accessCriteria,92.83,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.timeFrame,92.67,Drop,More than 40% missing values
+derivedSection.miscInfoModule.submissionTracking.firstMcpInfo.postDateStruct.date,92.05,Drop,More than 40% missing values
+derivedSection.miscInfoModule.submissionTracking.firstMcpInfo.postDateStruct.type,92.05,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.infoTypes,91.94,Drop,More than 40% missing values
+protocolSection.designModule.designInfo.maskingInfo.maskingDescription,91.06,Drop,More than 40% missing values
+resultsSection.moreInfoModule.certainAgreement.otherDetails,88.76,Drop,More than 40% missing values
+protocolSection.outcomesModule.otherOutcomes,88.71,Drop,More than 40% missing values
+resultsSection.participantFlowModule.recruitmentDetails,87.8,Retain,Protected for analytical requirements
+resultsSection.baselineCharacteristicsModule.populationDescription,87.44,Drop,More than 40% missing values
+protocolSection.statusModule.whyStopped,87.3,Retain,Protected for analytical requirements
+protocolSection.referencesModule.seeAlsoLinks,87.21,Drop,More than 40% missing values
+resultsSection.participantFlowModule.preAssignmentDetails,86.92,Retain,Protected for analytical requirements
+resultsSection.moreInfoModule.certainAgreement.restrictionType,85.4,Drop,More than 40% missing values
+protocolSection.statusModule.lastKnownStatus,85.34,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.description,84.45,Drop,More than 40% missing values
+protocolSection.designModule.designInfo.interventionModelDescription,83.61,Drop,More than 40% missing values
+protocolSection.oversightModule.isUsExport,82.34,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.description,82.14,Drop,More than 40% missing values
+documentSection.largeDocumentModule.largeDocs,79.45,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.seriousEvents,78.4,Drop,More than 40% missing values
+resultsSection.moreInfoModule.certainAgreement.restrictiveAgreement,76.54,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.otherEvents,74.54,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.timeFrame,74.2,Drop,More than 40% missing values
+resultsSection.moreInfoModule.pointOfContact.email,72.97,Drop,More than 40% missing values
+resultsSection.moreInfoModule.pointOfContact.phone,72.76,Drop,More than 40% missing values
+protocolSection.contactsLocationsModule.centralContacts,72.02,Drop,More than 40% missing values
+resultsSection.moreInfoModule.pointOfContact.title,71.43,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.frequencyThreshold,71.43,Drop,More than 40% missing values
+resultsSection.baselineCharacteristicsModule.denoms,71.43,Drop,More than 40% missing values
+protocolSection.statusModule.resultsFirstSubmitDate,71.43,Drop,More than 40% missing values
+protocolSection.statusModule.resultsFirstSubmitQcDate,71.43,Drop,More than 40% missing values
+resultsSection.moreInfoModule.pointOfContact.organization,71.43,Drop,More than 40% missing values
+resultsSection.moreInfoModule.certainAgreement.piSponsorEmployee,71.43,Drop,More than 40% missing values
+resultsSection.baselineCharacteristicsModule.measures,71.43,Drop,More than 40% missing values
+resultsSection.participantFlowModule.periods,71.43,Retain,Protected for analytical requirements
+protocolSection.statusModule.resultsFirstPostDateStruct.type,71.43,Drop,More than 40% missing values
+resultsSection.outcomeMeasuresModule.outcomeMeasures,71.43,Drop,More than 40% missing values
+resultsSection.adverseEventsModule.eventGroups,71.43,Drop,More than 40% missing values
+resultsSection.baselineCharacteristicsModule.groups,71.43,Drop,More than 40% missing values
+resultsSection.participantFlowModule.groups,71.43,Retain,Protected for analytical requirements
+protocolSection.statusModule.resultsFirstPostDateStruct.date,71.43,Drop,More than 40% missing values
+protocolSection.identificationModule.secondaryIdInfos,71.36,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.collaborators,68.76,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.responsibleParty.investigatorAffiliation,67.8,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.responsibleParty.investigatorTitle,67.8,Drop,More than 40% missing values
+protocolSection.sponsorCollaboratorsModule.responsibleParty.investigatorFullName,67.8,Drop,More than 40% missing values
+protocolSection.identificationModule.acronym,66.99,Drop,More than 40% missing values
+protocolSection.referencesModule.references,62.19,Drop,More than 40% missing values
+protocolSection.designModule.designInfo.maskingInfo.whoMasked,52.01,Drop,More than 40% missing values
+protocolSection.eligibilityModule.maximumAge,48.62,Drop,More than 40% missing values
+derivedSection.interventionBrowseModule.ancestors,47.79,Drop,More than 40% missing values
+protocolSection.ipdSharingStatementModule.ipdSharing,44.68,Drop,More than 40% missing values
+protocolSection.conditionsModule.keywords,40.88,Retain,Protected for analytical requirements
