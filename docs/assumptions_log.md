@@ -158,5 +158,87 @@ Week 1 data extraction, cleaning, transformation and documentation are complete.
 
 
 
+\## Week 2 – Database and SQL Analysis (11 December 2026)
 
+
+
+\### Database implementation
+
+\- Created a local SQLite database containing five related tables.
+
+\- Verified that all database row counts matched the processed CSV files.
+
+\- Database integrity and foreign key checks passed.
+
+\- Created an ERD documenting table relationships.
+
+\- The database file is excluded from GitHub because it can be recreated using the schema and processed datasets.
+
+
+
+\### SQL analysis decisions
+
+\- Termination rate includes TERMINATED, SUSPENDED and WITHDRAWN trials divided by all closed trials, including COMPLETED trials.
+
+\- Median enrollment excludes imputed enrollment values.
+
+\- Time to termination uses trial duration as a proxy for TERMINATED and SUSPENDED trials, excluding imputed and invalid durations.
+
+\- Dropout analysis includes only eligible participant-flow records.
+
+\- Therapeutic area dropout rankings require at least 20 eligible trials and exclude the Other category.
+
+\- Average dropout rates are calculated with equal weighting for each trial.
+
+\- Trials associated with multiple therapeutic areas may appear in multiple categories.
+
+\- Future trial start dates are retained but should not be interpreted as completed historical activity.
+
+
+
+\### Validation results
+
+\- Total trials: 10,218.
+
+\- Closed trials: 6,089.
+
+\- Stopped trials: 1,404.
+
+\- Overall termination rate: 23.06%.
+
+\- SQL and independent Pandas termination rate calculations matched.
+
+\- All ten therapeutic area dropout rankings matched the independent Pandas calculations.
+
+\- Eight SQL queries and eight corresponding CSV exports were generated.
+
+
+
+\### Statistical analysis preparation
+
+\- Completion duration dataset: 4,662 completed trials with valid, non-imputed durations.
+
+\- Eligible dropout dataset: 2,794 trials.
+
+\- Phase II dropout records: 1,607.
+
+\- Phase III dropout records: 1,056.
+
+\- Combined Phase II/III dropout records: 131.
+
+\- Combined Phase II/III trials will be excluded from the Phase II versus Phase III hypothesis test.
+
+
+
+\### Limitations
+
+\- Time to termination is a proxy, not a confirmed termination date.
+
+\- Recorded completion dates may include estimated dates.
+
+\- Small therapeutic area sample sizes require cautious interpretation.
+
+\- Dropout findings may be affected by participant-flow reporting and selection bias.
+
+\- Observed associations do not establish causation.
 

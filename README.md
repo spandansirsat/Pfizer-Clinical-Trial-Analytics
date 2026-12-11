@@ -100,13 +100,53 @@ https://clinicaltrials.gov/
 
 
 
+\## Database and SQL Analysis
+
+
+
+| Metric | Result |
+
+|---|---:|
+
+| Database tables | 5 |
+
+| Total database records across tables | 233,745 |
+
+| Active trials | 2,064 |
+
+| Completed trials | 4,685 |
+
+| Stopped trials | 1,404 |
+
+| Closed trials | 6,089 |
+
+| Overall termination rate | 23.06% |
+
+| SQL analytical queries | 8 |
+
+| SQL result exports | 8 |
+
+| Statistical dataset exports | 2 |
+
+| Valid completion duration records | 4,662 |
+
+| Eligible dropout records | 2,794 |
+
+
+
+Database integrity, foreign key checks and row count validations passed. Independent Pandas calculations matched the SQL termination rate and therapeutic area dropout rankings.
+
+
+
 \## Project Status
+
+
 
 
 
 \- \[x] Week 1: Data extraction, cleaning and transformation.
 
-\- \[ ] Week 2: Database development and SQL analysis.
+\- \[x] Week 2: Database development and SQL analysis.
 
 \- \[ ] Week 3: Statistical analysis and findings.
 
@@ -130,6 +170,14 @@ https://clinicaltrials.gov/
 
 
 
+\- \[Database ERD](docs/erd.png)
+
+\- \[Database Schema](sql/schema.sql)
+
+\- \[SQL Queries](sql/)
+
+
+
 \## Important Notes
 
 
@@ -150,7 +198,7 @@ Large raw data files are stored locally and excluded from the GitHub repository.
 
 
 
-ChatGPT is being used for learning, technical guidance and troubleshooting.
+ChatGPT was used for learning, technical guidance, code and SQL examples, troubleshooting, validation guidance and documentation drafting. The author executed the analysis locally and reviewed the outputs. AI-assisted work is disclosed in accordance with the traineeship requirements.
 
 
 

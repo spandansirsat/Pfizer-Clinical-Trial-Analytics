@@ -1,0 +1,24 @@
+therapeutic_area,trial_count,median_enrollment
+Infectious Disease,975,150.0
+Dermatology,301,150.0
+Ophthalmology,212,129.0
+Rheumatology,269,119.0
+Reproductive Health,122,114.5
+Critical Care,24,113.0
+Cardiovascular,532,107.5
+Endocrinology,538,104.5
+Respiratory,370,101.0
+Pain Management,285,100.0
+Gastroenterology,327,95.0
+Neurology,630,87.5
+Genetic Disorders,10,84.0
+Psychiatry,393,81.0
+Urology,45,80.0
+Nephrology,170,71.0
+ENT,35,66.0
+Other,2764,65.0
+Musculoskeletal,29,60.0
+Immunology & Allergy,82,60.0
+Hematology,193,60.0
+Dentistry,63,60.0
+Oncology,3558,57.5

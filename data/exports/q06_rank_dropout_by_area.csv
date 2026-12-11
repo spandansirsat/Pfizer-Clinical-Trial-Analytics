@@ -1,0 +1,11 @@
+dropout_rank,therapeutic_area,eligible_trials,avg_dropout_pct
+1,Oncology,766,40.66
+2,Rheumatology,97,32.49
+3,Neurology,193,31.43
+4,Gastroenterology,102,31.21
+5,Immunology & Allergy,36,28.16
+6,Dermatology,116,25.65
+7,Psychiatry,144,22.52
+8,Hematology,48,22.13
+9,Respiratory,147,21.76
+10,Nephrology,40,21.69
