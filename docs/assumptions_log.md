@@ -242,3 +242,31 @@ Week 1 data extraction, cleaning, transformation and documentation are complete.
 
 \- Observed associations do not establish causation.
 
+
+
+\## Week 3 — Statistical Analysis Decisions (12 December 2026)
+
+
+
+\- Completion duration analysis excludes imputed and invalid durations.
+
+\- Combined Phase II/III trials are reported separately and excluded from the Phase II versus Phase III hypothesis test.
+
+\- A significance level of 0.05 and a two-tailed hypothesis test were selected.
+
+\- Welch's t-test was used to accommodate unequal variances.
+
+\- The F-test is sensitive to non-normal distributions.
+
+\- Histogram bins were set to 365 days for easier interpretation.
+
+\- Two zero-day durations were retained after sensitivity analysis demonstrated negligible impact. Their underlying cause remains unverified.
+
+\- Dropout means represent equally weighted trial-level rates rather than pooled participant-level rates.
+
+\- Missing or inconsistent participant-flow records were excluded, potentially introducing selection bias.
+
+\- Statistical associations do not establish causation.
+
+\- Excel data connections may require updating local CSV paths when the workbook is opened on another computer.
+

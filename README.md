@@ -202,6 +202,68 @@ ChatGPT was used for learning, technical guidance, code and SQL examples, troubl
 
 
 
+\## Week 3 — Statistical Analysis
+
+
+
+Statistical analysis was performed using Microsoft Excel, dynamic array formulas and the Analysis ToolPak.
+
+
+
+| Metric | Result |
+
+|---|---:|
+
+| Completed trials analyzed | 4,662 |
+
+| Eligible dropout records | 2,794 |
+
+| Mean completion duration | 1,001.40 days |
+
+| Median completion duration | 783 days |
+
+| Phase II mean dropout | 27.43% |
+
+| Phase III mean dropout | 26.39% |
+
+| Mean dropout difference | 1.04 percentage points |
+
+| F-test two-tailed p-value | 0.004308 (approx.) |
+
+| Welch's t-test p-value | 0.409098 |
+
+
+
+\### Key Findings
+
+
+
+\- Completion durations follow a right-skewed distribution.
+
+\- Phase II has the highest observed mean completion duration.
+
+\- No statistically significant difference in average dropout rates was detected between Phase II and Phase III at the 5% significance level.
+
+\- Excluding two zero-day durations had a negligible impact on the overall mean.
+
+
+
+\### Week 3 Deliverables
+
+
+
+\- \[Statistical Analysis Workbook](excel/statistical\_analysis.xlsx)
+
+\- \[Statistical Findings Memo](docs/findings\_memo.md)
+
+\- \[Descriptive Statistics Evidence](docs/evidence/w3\_descriptives.png)
+
+\- \[Histogram Evidence](docs/evidence/w3\_histogram.png)
+
+\- \[Hypothesis Testing Evidence](docs/evidence/w3\_ttest.png)
+
+
+
 \## Author
 
 
