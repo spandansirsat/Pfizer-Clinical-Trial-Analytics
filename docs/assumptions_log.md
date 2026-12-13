@@ -270,3 +270,189 @@ Week 1 data extraction, cleaning, transformation and documentation are complete.
 
 \- Excel data connections may require updating local CSV paths when the workbook is opened on another computer.
 
+
+
+\## Additional Data Processing Assumptions
+
+
+
+\- The extracted dataset is a subset of the ClinicalTrials.gov registry and is not assumed to be a statistically representative random sample.
+
+\- The dataset contains trials from multiple sponsors and is not restricted to Pfizer-sponsored studies.
+
+\- Combined Phase II/III trials are maintained as a separate phase category.
+
+\- Recorded zero enrollment values were retained rather than treated as missing.
+
+\- Enrollment values may represent actual or estimated participant counts.
+
+\- Essential high-null fields were retained where required for downstream analysis.
+
+\- Unmapped therapeutic conditions were classified as Other.
+
+\- Therapeutic area classifications are based on keyword matching and have not been clinically validated.
+
+\- Termination reasons were classified using rule-based keyword and regular expression matching.
+
+\- Where multiple termination reason categories matched, predefined classification priorities were applied.
+
+\- Missing termination reasons were retained as a separate category.
+
+\- For participant flow containing multiple periods, STARTED counts from the first period and COMPLETED counts from the final period were used.
+
+\- Participant counts were aggregated across reported groups.
+
+\- Records with zero starting participants, missing counts, completed counts exceeding starting counts, inconsistent participant flow or incompatible reporting units were excluded from dropout analysis.
+
+\- Valid dropout rates range from 0 to 1 inclusive.
+
+\- Participant flow aggregation assumes reasonable continuity between reporting periods, which cannot always be independently established.
+
+\- Duplicate unnamed site records were retained where distinct facilities could not be reliably identified.
+
+\- Missing geographic coordinates were not replaced with invented locations.
+
+\- Geographic coordinates may represent approximate city-level locations rather than exact facility locations.
+
+
+
+\## Week 4 - Power BI and Dashboard Decisions (13 December 2026)
+
+
+
+\### KPI definitions
+
+
+
+\- Total trials are counted using unique clinical trial identifiers.
+
+\- Active trials include RECRUITING, ACTIVE\_NOT\_RECRUITING and ENROLLING\_BY\_INVITATION statuses.
+
+\- Completed trials include records with COMPLETED status.
+
+\- Stopped trials include TERMINATED, SUSPENDED and WITHDRAWN statuses.
+
+\- Other trial statuses are not included in the active, completed or stopped KPI categories.
+
+\- Closed trials consist of completed and stopped trials.
+
+\- Termination rate is calculated as stopped trials divided by closed trials.
+
+\- Average enrollment duration is a proxy based on primary completion date minus trial start date.
+
+\- Average dropout rates are calculated using eligible trial-level rates with equal weighting.
+
+\- Missing dropout rates are excluded rather than interpreted as zero.
+
+
+
+\### Dashboard design and filtering
+
+
+
+\- Five processed tables were imported into Power BI.
+
+\- The trials table serves as the central analytical table.
+
+\- Relationships support filtering across therapeutic areas, participant flow, termination reasons and trial sites.
+
+\- Therapeutic area dropout rankings require at least 20 eligible trials and exclude the Other category.
+
+\- Rankings are based on unrounded average dropout rates.
+
+\- Displayed percentages are rounded for readability.
+
+\- Formatted KPI display measures are used for presentation while underlying numeric measures are retained.
+
+\- Phase, therapeutic area, intervention type and sponsor classification are available as dashboard filters.
+
+\- The hypothesis test annotation represents the full eligible statistical dataset and does not dynamically recalculate when dashboard filters change.
+
+\- Drill-down functionality supports exploration by phase, therapeutic area and intervention type.
+
+
+
+\### Geographic analysis
+
+
+
+\- Country-level trial counts use unique clinical trial identifiers rather than raw site record counts.
+
+\- A multinational trial may be counted in multiple countries.
+
+\- Country-level trial counts should not be summed to calculate the global unique trial count.
+
+\- Country-level termination rates use stopped trials divided by closed trials associated with the selected country.
+
+\- Countries with small numbers of closed trials may display extreme termination rates.
+
+\- Country-level termination rates should not be interpreted as evidence of national clinical trial performance or causation.
+
+\- The geographic visualization represents registered trial locations rather than participant population density.
+
+
+
+\### Time trend interpretation
+
+
+
+\- The extraction represents a snapshot of a live clinical trial registry.
+
+\- The 2026 annual trial count represents a partial reporting year.
+
+\- Future start dates in 2027 and 2028 represent planned trial activity.
+
+\- Lower future-year counts should not be interpreted as evidence of a decline in actual clinical trial activity.
+
+
+
+\### Dashboard validation
+
+
+
+\- Independent SQL calculations matched the Power BI values for total, active, completed and stopped trials and the overall termination rate.
+
+\- The average enrollment duration proxy was independently cross-checked against SQL.
+
+\- The United States trial count of 4,087 and termination rate of 26.39% matched independent SQL calculations.
+
+\- Phase and therapeutic area slicers and dashboard drill-down functionality were tested.
+
+\- Validation screenshots are retained in docs/evidence.
+
+
+
+\## Final Project and Submission Decisions (13 December 2026)
+
+
+
+\- The four planned analytical milestones were completed on an accelerated schedule.
+
+\- Git commit dates reflect actual development activity rather than an artificial four-week distribution.
+
+\- The minimum numerical requirement of 15 commits was achieved.
+
+\- Large raw data files and the local SQLite database are excluded from version control.
+
+\- Processed datasets, database schema, notebooks and SQL exports are included in the submission.
+
+\- Repeating the API extraction may produce different results because ClinicalTrials.gov is a live registry.
+
+\- Local file paths may require adjustment when opening the Excel workbook or Power BI dashboard on another computer.
+
+\- A complete fresh end-to-end rebuild has not been independently verified.
+
+\- SQL comment compliance has not been fully verified.
+
+\- AI assistance is disclosed in the README.
+
+\- Final findings are intended for educational and exploratory analytical purposes, not clinical decision-making.
+
+
+
+\## Final Project Status
+
+
+
+All four planned analytical milestones have been completed. The project is prepared for final submission and evaluator review, subject to the documented limitations.
+
